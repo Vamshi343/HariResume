@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malgari Harikiran Reddy - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Calibri', Arial, sans-serif;
+            line-height: 1.4;
+            color: #333;
+            padding: 35px 45px;
+            font-size: 11pt;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 16px;
+            padding-bottom: 10px;
+            border-bottom: 2.5px solid #34495e;
+        }
+        
+        .name {
+            font-size: 26pt;
+            color: #2c3e50;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+        }
+        
+        .contact {
+            font-size: 10pt;
+            color: #555;
+        }
+        
+        .section {
+            margin-bottom: 15px;
+        }
+        
+        .section-title {
+            font-size: 11.5pt;
+            font-weight: 700;
+            color: #2c3e50;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 8px;
+            padding-bottom: 3px;
+            border-bottom: 1.5px solid #3498db;
+        }
+        
+        .objective {
+            text-align: justify;
+            font-size: 10.5pt;
+            line-height: 1.45;
+            color: #444;
+        }
+        
+        .edu-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-size: 10.5pt;
+        }
+        
+        .edu-title {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+        
+        .edu-detail {
+            color: #666;
+            font-style: italic;
+            font-size: 10pt;
+        }
+        
+        .edu-year {
+            color: #555;
+            font-size: 10pt;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        
+        .skill-category {
+            font-size: 10pt;
+            line-height: 1.5;
+        }
+        
+        .skill-category strong {
+            color: #2c3e50;
+            display: block;
+            margin-bottom: 3px;
+            font-size: 10.5pt;
+        }
+        
+        .skill-category ul {
+            margin-left: 18px;
+            margin-top: 3px;
+        }
+        
+        .skill-category li {
+            margin-bottom: 2px;
+        }
+        
+        .single-line {
+            font-size: 10pt;
+            margin-bottom: 3px;
+        }
+        
+        .single-line strong {
+            color: #2c3e50;
+        }
+        
+        .bring-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            font-size: 10pt;
+            line-height: 1.4;
+        }
+        
+        .bring-item {
+            padding-left: 15px;
+            position: relative;
+        }
+        
+        .bring-item:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #27ae60;
+            font-weight: bold;
+            font-size: 11pt;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px;
+            font-size: 10pt;
+        }
+        
+        .declaration {
+            font-size: 10pt;
+            margin-top: 12px;
+        }
+        
+        .sig-row {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="name">MALGARI HARIKIRAN REDDY</div>
+        <div class="contact">📧 harikiranreddy853@gmail.com | 📱 +91 7893748736 | 📍 Chevella, Telangana</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Career Objective</div>
+        <p class="objective">
+            To work in a globally competitive environment where I can enhance my skills and abilities through learning and challenges in a development-focused setting, contributing towards organizational growth as well as my professional advancement.
+        </p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+        <div class="edu-row">
+            <div>
+                <div class="edu-title">Bachelor of Technology (B.Tech)</div>
+                <div class="edu-detail">Joginpally B.R. Institute of Engineering and Technology | CGPA: 6.0/10</div>
+            </div>
+            <div class="edu-year">2025</div>
+        </div>
+        <div class="edu-row">
+            <div>
+                <div class="edu-title">Intermediate - Vivekananda Junior College</div>
+                <div class="edu-detail">Board of Intermediate Education | CGPA: 7.3/10</div>
+            </div>
+            <div class="edu-year">2021</div>
+        </div>
+        <div class="edu-row">
+            <div>
+                <div class="edu-title">Secondary School - Nava Chaitanya High School</div>
+                <div class="edu-detail">Board of Secondary Education | CGPA: 8.7/10</div>
+            </div>
+            <div class="edu-year">2019</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Key Skills</div>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <strong>Communication & Interpersonal</strong>
+                <ul>
+                    <li>Excellent verbal and written communication</li>
+                    <li>Fluent in Hindi, Telugu, and English</li>
+                    <li>Collaborative team player</li>
+                    <li>Strong interpersonal abilities</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <strong>Professional Attributes</strong>
+                <ul>
+                    <li>Positive mindset and helping nature</li>
+                    <li>Hard working and cooperative</li>
+                    <li>Self-confident and proactive</li>
+                    <li>Ready to accept challenges</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Technical Proficiency</div>
+        <div class="single-line"><strong>Computer Skills:</strong> MS Office (Word, Excel, PowerPoint), Email Management, Data Entry</div>
+        <div class="single-line"><strong>Languages Known:</strong> Hindi, Telugu, English (Read, Write, Speak - Fluent)</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">What I Bring</div>
+        <div class="bring-list">
+            <div class="bring-item">Customer-focused with helping nature</div>
+            <div class="bring-item">Positive attitude in all situations</div>
+            <div class="bring-item">Strong work ethic and dedication</div>
+            <div class="bring-item">Self-confident and proactive approach</div>
+            <div class="bring-item">Team player with cooperative mindset</div>
+            <div class="bring-item">Ready to embrace new challenges</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Work Experience</div>
+        <div class="single-line">Fresher - Eager to begin professional journey and contribute effectively</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Additional Information</div>
+        <div class="info-grid">
+            <div><strong>Availability:</strong> Immediate</div>
+            <div><strong>Shift Flexibility:</strong> Open to all shifts</div>
+            <div><strong>Work Mode:</strong> Office/WFH</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Personal Details</div>
+        <div class="info-grid">
+            <div><strong>Date of Birth:</strong> 18th August 2002</div>
+            <div><strong>Nationality:</strong> Indian</div>
+            <div><strong>Marital Status:</strong> Single</div>
+        </div>
+        <div class="single-line" style="margin-top: 5px;"><strong>Father's Name:</strong> Malgari Jaipal Reddy</div>
+        <div class="single-line"><strong>Address:</strong> H-No. 7-31, Reddy Colony, Chevella, K.V. Rangareddy District, Telangana - 501503</div>
+    </div>
+
+    <div class="declaration">
+        <strong>Declaration:</strong> I hereby confirm that the information furnished above is true to the best of my knowledge and belief.
+        <div class="sig-row">
+            <div>
+                <strong>Place:</strong> Hyderabad<br>
+                <strong>Date:</strong> ___________
+            </div>
+            <div style="text-align: right; padding-right: 20px;">
+                ___________________<br>
+                (Malgari Harikiran Reddy)
+            </div>
+        </div>
+    </div>
+</body>
+</html>
